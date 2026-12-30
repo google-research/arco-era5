@@ -128,7 +128,7 @@ ar_full_37_1h = ds.sel(time=slice(ds.attrs['valid_time_start'], ds.attrs['valid_
 |duct_base_height                                               |dctb          |m                    |https://codes.ecmwf.int/grib/param-db/228017     |[era5_sl_hourly.cfg](raw/daily/era5_sl_hourly.cfg)|
 |eastward_gravity_wave_surface_stress                           |lgws          |N m**-2 s            |https://codes.ecmwf.int/grib/param-db/195        |[era5_sl_hourly.cfg](raw/daily/era5_sl_hourly.cfg)|
 |eastward_turbulent_surface_stress                              |ewss          |N m**-2 s            |https://codes.ecmwf.int/grib/param-db/180        |[era5_sl_hourly.cfg](raw/daily/era5_sl_hourly.cfg)|
-|evaporation                                                    |e             |m of water equivalent|https://codes.ecmwf.int/grib/param-db/182        |[era5_sl_hourly.cfg](raw/daily/era5_sl_hourly.cfg)|
+|evaporation                                                    |e             |m of water equivalent|https://codes.ecmwf.int/grib/param-db/182        |[era5_sl_hourly_evaporation.cfg](raw/daily/era5_sl_hourly_evaporation.cfg)|
 |forecast_albedo                                                |fal           |(0 - 1)              |https://codes.ecmwf.int/grib/param-db/243        |[era5_sl_hourly.cfg](raw/daily/era5_sl_hourly.cfg)|
 |forecast_logarithm_of_surface_roughness_for_heat               |flsr          |~                    |https://codes.ecmwf.int/grib/param-db/245        |[era5_sl_hourly.cfg](raw/daily/era5_sl_hourly.cfg)|
 |forecast_surface_roughness                                     |fsr           |m                    |https://codes.ecmwf.int/grib/param-db/244        |[era5_sl_hourly.cfg](raw/daily/era5_sl_hourly.cfg)|
