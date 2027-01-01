@@ -41,8 +41,10 @@ def raw_data_download_dataflow_job(mode: str, first_day: datetime.date):
 
     command = (
         f"{PYTHON_PATH} /weather/weather_dl/weather-dl {config_path} "
-        f"--runner DataflowRunner --project {PROJECT} --region {REGION} --temp_location "
-        f'"gs://{BUCKET}/tmp/" --disk_size_gb 260 --job_name {job_name} '
+        f"--runner DataflowRunner --project {PROJECT} --region {REGION} "
+        "--no_use_public_ips "
+        f"--subnetwork regions/{REGION}/subnetworks/default "
+        f'--temp_location "gs://{BUCKET}/tmp/" --disk_size_gb 260 --job_name {job_name} '
         f"--sdk_container_image {WEATHER_TOOLS_SDK_CONTAINER_IMAGE} --experiment use_runner_v2 "
         f"--manifest-location {MANIFEST_LOCATION} "
     )
@@ -63,6 +65,8 @@ def data_splitting_dataflow_job(date: str, root_path: str):
             f' "{root_path}/ERA5GRIB/HRES/Month/{year}/{month}_hres_{DATASET}.grb2" '
             f'--output-template "{root_path}/ERA5GRIB/HRES/Month/{first}/{zero}.grb2_{typeOfLevel}_{shortName}.grib" '
             f'--runner DataflowRunner --project {PROJECT} --region {REGION} '
+            '--no_use_public_ips '
+            f'--subnetwork regions/{REGION}/subnetworks/default '
             f'--temp_location gs://{BUCKET}/tmp --disk_size_gb 3600 '
             f'--job_name split-{DATASET}-data-{month} '
             f'--sdk_container_image {WEATHER_TOOLS_SDK_CONTAINER_IMAGE} '

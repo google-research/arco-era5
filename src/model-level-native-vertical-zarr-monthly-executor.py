@@ -53,6 +53,8 @@ def generate_args(
         "--runner", "DataflowRunner",
         "--project", project,
         "--region", region,
+        "--no_use_public_ips",
+        "--subnetwork", f"regions/{region}/subnetworks/default",
         "--experiments", "use_runner_v2",
         "--save_main_session",
         "--worker_machine_type", "n2-standard-16",

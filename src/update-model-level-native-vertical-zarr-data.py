@@ -59,5 +59,5 @@ if __name__ ==  "__main__":
         )
     
     if not known_args.disable_metadata_update:
-        update_zarr_metadata(known_args.output_path, known_args.end_date, ExecTypes.ERA5)
+        update_zarr_metadata(known_args.output_path, known_args.end_date, ExecTypes.ERA5.value)
         logger.info(f"Update metadata for zarr file: {known_args.output_path} completed.")

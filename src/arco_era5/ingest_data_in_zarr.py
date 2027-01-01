@@ -77,6 +77,8 @@ def generate_override_args(
         "--runner", "DataflowRunner",
         "--project", project,
         "--region", region,
+        "--no_use_public_ips",
+        "--subnetwork", f"regions/{region}/subnetworks/default",
         "--experiments", "use_runner_v2",
         "--disk_size_gb", "250",
         "--job_name", job_name,
