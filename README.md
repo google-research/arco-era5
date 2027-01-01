@@ -930,6 +930,11 @@ ARCO-ERA5: An Analysis-Ready Cloud-Optimized Reanalysis Dataset.
 https://ams.confex.com/ams/103ANNUAL/meetingapp.cgi/Paper/415842
 ```
 
+If the AMS meeting page does not load, the
+[conference abstract on NASA SciX](https://scixplorer.org/abs/2023AMS...10315842C/abstract)
+is indexed under bibcode `2023AMS...10315842C`. The authors also describe the dataset
+in [their ARCO-ERA5 poster (PDF)](https://ecmwfevents.com/assets/posters/arco-era5-for-sparc1666409956.pdf).
+
 In addition, please cite the ERA5 dataset accordingly:
 
 ```
